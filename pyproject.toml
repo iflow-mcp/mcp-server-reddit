@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-reddit"
+name = "iflow-mcp_mcp-server-reddit"
 version = "0.2.0"
 description = "A Model Context Protocol (MCP) server that provides tools for fetching Reddit content, including frontpage posts, subreddit information and hot posts, post details, and comments."
 readme = "README.md"
@@ -24,6 +24,9 @@ dependencies = [
 
 [project.scripts]
 mcp-server-reddit = "mcp_server_reddit:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_server_reddit"]
 
 [build-system]
 requires = ["hatchling"]
